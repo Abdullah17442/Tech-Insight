@@ -62,8 +62,8 @@ function ContactPage() {
                 <div className="contact-email">
                   <span>Email</span>
 
-                  <a href="mailto:contact@techinside.com">
-                    contact@techinside.com
+                  <a href="support.techinsight@gmail.com">
+                    support.techinsight@gmail.com
                   </a>
                 </div>
               </div>
