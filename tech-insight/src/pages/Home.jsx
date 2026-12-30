@@ -494,8 +494,8 @@ return ( <div className="site">
             Have a story, correction, partnership idea or question?
           </p>
 
-          <a href="mailto:contact@techinside.com">
-            contact@techinside.com
+          <a href="mailto:support.techinsight@gmail.com">
+            support.techinsight@gmail.com
           </a>
 
           <Link to="/about">About Tech Inside →</Link>
