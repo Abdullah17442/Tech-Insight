@@ -1,1 +1,7 @@
 
+# This is a JavaScript/React project. Python dependencies are not used.
+# Install and manage dependencies from the tech-insight directory with:
+#   npm install
+#
+# Dependency versions are declared in tech-insight/package.json and
+# locked in tech-insight/package-lock.json.
